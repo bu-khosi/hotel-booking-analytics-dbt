@@ -154,13 +154,13 @@ The estimated room revenue metric is calculated using ADR multiplied by the numb
 ## Dashboard Screenshots
 
 ### 1. Booking Performance
-![Booking Performance](<Screenshots/Booking Performance.png>)
+![Booking Performance](Screenshots/booking_performance.png)
 
 ### 2. Cancellation Insights
-![Cancellation Insights](<Screenshots/Cancellation Insights.png>)
+![Cancellation Insights](Screenshots/cancellation_insights.png)
 
 ### 3. Customer Behaviour
-![Customer Behaviour](<Screenshots/Customer Behaviour.png>)
+![Customer Behaviour](Screenshots/customer_behaviour.png)
 
 ---
 
