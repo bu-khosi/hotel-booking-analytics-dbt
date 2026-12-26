@@ -151,6 +151,19 @@ Customer Behaviour
 
 The estimated room revenue metric is calculated using ADR multiplied by the number of booked nights for non-cancelled records. It is an analytical estimate, not audited or realised revenue.
 
+## Dashboard Screenshots
+
+### 1. Booking Performance
+![Booking Performance](<Screenshots/Booking Performance.png>)
+
+### 2. Cancellation Insights
+![Cancellation Insights](<Screenshots/Cancellation Insights.png>)
+
+### 3. Customer Behaviour
+![Customer Behaviour](<Screenshots/Customer Behaviour.png>)
+
+---
+
 8. Repository Structure
 
 hotel-booking-analytics-dbt/
