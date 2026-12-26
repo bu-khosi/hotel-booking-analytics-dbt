@@ -1,0 +1,78 @@
+version: 2
+
+models:
+  - name: int_hotel_booking_metrics
+    columns:
+      - name: hotel
+        data_tests:
+          - not_null
+          - unique
+
+      - name: total_bookings
+        data_tests:
+          - not_null
+
+      - name: cancelled_bookings
+        data_tests:
+          - not_null
+
+  - name: mart_hotel_performance
+    columns:
+      - name: hotel
+        data_tests:
+          - not_null
+          - unique
+
+      - name: cancellation_rate
+        data_tests:
+          - not_null
+
+      - name: confirmed_bookings
+        data_tests:
+          - not_null
+
+  - name: mart_market_segment_performance
+    columns:
+      - name: market_segment
+        data_tests:
+          - not_null
+          - unique
+
+      - name: total_bookings
+        data_tests:
+          - not_null
+
+      - name: cancelled_bookings
+        data_tests:
+          - not_null
+
+      - name: cancellation_rate_percentage
+        data_tests:
+          - not_null
+
+  - name: int_cancellation_by_segment
+    columns:
+      - name: market_segment
+        data_tests:
+          - not_null
+          - unique
+
+      - name: total_bookings
+        data_tests:
+          - not_null
+
+      - name: cancelled_bookings
+        data_tests:
+          - not_null
+
+      - name: confirmed_bookings
+        data_tests:
+          - not_null
+
+      - name: cancellation_rate_percentage
+        data_tests:
+          - not_null
+
+      - name: confirmation_rate_percentage
+        data_tests:
+          - not_null

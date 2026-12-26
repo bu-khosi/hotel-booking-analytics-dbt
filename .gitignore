@@ -1,0 +1,21 @@
+
+target/
+dbt_packages/
+logs/
+.env
+dbt_internal_packages/
+# Local DuckDB databases
+*.duckdb
+*.duckdb.wal
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Python cache
+_pycache_/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
