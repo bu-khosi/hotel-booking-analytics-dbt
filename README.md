@@ -157,10 +157,10 @@ The estimated room revenue metric is calculated using ADR multiplied by the numb
 ![Booking Performance](https://raw.githubusercontent.com/bu-khosi/hotel-booking-analytics-dbt/master/Screenshots/booking_performance.png)
 
 ### 2. Cancellation Insights
-![Cancellation Insights](Screenshots/cancellation_insights.png)
+![Cancellation Insights](https://raw.githubusercontent.com/bu-khosi/hotel-booking-analytics-dbt/master/Screenshots/cancellation_insights.png)
 
 ### 3. Customer Behaviour
-![Customer Behaviour](Screenshots/customer_behaviour.png)
+![Customer Behaviour](https://raw.githubusercontent.com/bu-khosi/hotel-booking-analytics-dbt/master/Screenshots/customer_behaviour.png)
 
 ---
 
