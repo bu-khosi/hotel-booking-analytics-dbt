@@ -255,7 +255,7 @@ Potential extensions include:
 
 Golden Gabula
 
-IT & Data Analytics Professional | Data Engineering | Business Intelligence | Python | SQL
+IT & Data Analytics Professional | Data Engineering | Business Intelligence | Python | SQL | Machine Learning |
 
 GitHub: bu-khosi
 
