@@ -38,37 +38,17 @@ Visual Studio Code	Development environment
 
 4. Data Pipeline Architecture
 
-The project follows a structured analytics engineering workflow:
+## 4. Data Pipeline Architecture
 
-Raw Hotel Booking Data
-          |
-          v
-Python Data Cleaning
-          |
-          v
-Processed Dataset
-          |
-          v
-DuckDB Database
-          |
-          v
-dbt Transformation Layer
-          |
-          +------------------+
-          |                  |
-          v                  v
-       Staging          Intermediate
-          |                  |
-          +--------+---------+
-                   |
-                   v
-              Mart Models
-                   |
-                   v
-           Microsoft Power BI
-                   |
-                   v
-          Business Intelligence
+The project follows an end-to-end data engineering and analytics workflow, from raw data preparation to business intelligence reporting.
+
+View the complete visual architecture here:
+
+[View Hotel Booking Analytics – Data Architecture](DATA_ARCHITECTURE.md)
+
+---
+
+
 
 5. Data Preparation
 
