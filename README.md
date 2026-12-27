@@ -163,7 +163,13 @@ The estimated room revenue metric is calculated using ADR multiplied by the numb
 ![Customer Behaviour](https://raw.githubusercontent.com/bu-khosi/hotel-booking-analytics-dbt/master/Screenshots/customer_behaviour.png)
 
 ---
+## Data Architecture
 
+The project follows an end-to-end analytics pipeline:
+
+
+    
+    
 8. Repository Structure
 
 hotel-booking-analytics-dbt/
