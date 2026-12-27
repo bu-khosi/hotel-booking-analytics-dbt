@@ -2,7 +2,7 @@
 
 This diagram illustrates the end-to-end data engineering and analytics workflow used in this project.
 
-[![Data Architecture](Screenshots/hotel_booking_architecture.png)](https://github.com/bu-khosi/hotel-booking-analytics-dbt/blob/master/Screenshots/hotel_booking_architecture.png.png)
+![Data Architecture](Screenshots/hotel_booking_architecture.png.png)
 
 ## Pipeline
 
