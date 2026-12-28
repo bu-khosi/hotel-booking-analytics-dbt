@@ -6,7 +6,7 @@ An end-to-end hotel booking analytics project built using Python, DuckDB, dbt an
 
 1. ## Project Overview
 
-2. ## Key Findings
+ ## Key Findings
 - **Cancellation**: City Hotel 41.73% vs Resort Hotel 27.76%
 - **Highest risk segment**: Transient Customers at 40.75%
 - **ADR**: City Hotel 106 vs Resort Hotel Approximately 95
