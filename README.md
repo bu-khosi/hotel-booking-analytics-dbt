@@ -6,11 +6,12 @@ An end-to-end hotel booking analytics project built using Python, DuckDB, dbt an
 
 1. ## Project Overview
 
- ## Key Findings
-- **Cancellation**: City Hotel 41.73% vs Resort Hotel 27.76%
-- **Highest risk segment**: Transient Customers at 40.75%
-- **ADR**: City Hotel 106 vs Resort Hotel Approximately 95
-- **Lead time**: Approximately 104 days on average, longer lead times cancelled more.
+## Key Findings
+
+- **Cancellation gap by hotel type**: City Hotel cancelled at **41.73%**, compared with **27.76%** for Resort Hotel, a difference of almost 14 percentage points.
+- **Highest-risk customer segment**: Transient customers had the highest cancellation rate at **40.75%**, making them the key segment for cancellation-reduction efforts.
+- **Pricing difference**: City Hotel achieved a higher average daily rate (**ADR 106**) than Resort Hotel (**ADR approximately 95**), despite its higher cancellation rate.
+- **Lead time risk**: Bookings were made approximately **104 days** in advance on average, and longer lead times were associated with higher cancellation behaviour.
 
 The hospitality industry relies on accurate booking information to understand customer behaviour, monitor cancellations, evaluate revenue opportunities and improve operational performance.
 
