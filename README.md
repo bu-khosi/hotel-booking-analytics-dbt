@@ -1,10 +1,16 @@
-Hotel Booking Analytics | Data Engineering & Business Intelligence
+Hotel Booking Analytics | Data Engineering & Business Intelligence.
 
 An end-to-end hotel booking analytics project built using Python, DuckDB, dbt and Microsoft Power BI. This project demonstrates how raw booking data can be cleaned, transformed, tested and modelled into business-ready insights to support hotel performance analysis and decision-making.
 
 ⸻
 
 1. Project Overview
+
+2. ## Key Findings
+- **Cancellation**: City Hotel 41.73% vs Resort Hotel 27.76%
+- **Highest risk segment**: Transient Customers at 40.75%
+- **ADR**: City Hotel 106 vs Resort Hotel Approximately 95
+- **Lead time**: Approximately 104 days on average, longer lead times cancelled more.
 
 The hospitality industry relies on accurate booking information to understand customer behaviour, monitor cancellations, evaluate revenue opportunities and improve operational performance.
 
@@ -46,6 +52,12 @@ View the complete visual architecture here:
 
 [View Hotel Booking Analytics – Data Architecture](DATA_ARCHITECTURE.md)
 
+| Technology | Purpose |
+| --- | --- |
+| Python | Data cleaning and preparation |
+| DuckDB | Analytical database |
+| dbt | Data transformation, modelling and testing |
+| Microsoft Power BI | Interactive dashboards and reporting |
 ---
 
 
