@@ -36,7 +36,7 @@ Microsoft Power BI	Interactive dashboards and reporting
 Git & GitHub	Version control and project documentation
 Visual Studio Code	Development environment
 
-4. Data Pipeline Architecture
+
 
 ## 4. Data Pipeline Architecture
 
