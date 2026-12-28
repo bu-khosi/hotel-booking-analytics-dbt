@@ -276,3 +276,5 @@ Project Repository: Hotel Booking Analytics – dbt
 ⸻
 
 This project is part of my practical data analytics and engineering portfolio, demonstrating the application of Python, SQL, DuckDB, dbt and Power BI to a real-world hospitality analytics use case.
+
+
