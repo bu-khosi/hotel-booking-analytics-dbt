@@ -1,10 +1,10 @@
-Hotel Booking Analytics | Data Engineering & Business Intelligence.
+## Hotel Booking Analytics | Data Engineering & Business Intelligence.
 
 An end-to-end hotel booking analytics project built using Python, DuckDB, dbt and Microsoft Power BI. This project demonstrates how raw booking data can be cleaned, transformed, tested and modelled into business-ready insights to support hotel performance analysis and decision-making.
 
 ⸻
 
-1. Project Overview
+1. ## Project Overview
 
 2. ## Key Findings
 - **Cancellation**: City Hotel 41.73% vs Resort Hotel 27.76%
@@ -18,7 +18,7 @@ This project analyses hotel booking data from City Hotels and Resort Hotels to e
 
 The solution combines Python-based data preparation, DuckDB for analytical storage, dbt for modular data transformation and Power BI for business intelligence reporting.
 
-2. Business Objectives
+2. ## Business Objectives
 
 The main objectives are to:
 
@@ -30,7 +30,7 @@ The main objectives are to:
 * Estimate room revenue using ADR and booked nights.
 * Identify trends that can support hotel revenue and operational planning.
 
-3. Technology Stack
+3. ## Technology Stack
 
 Technology	Purpose
 Python	Data cleaning and preparation
@@ -44,7 +44,7 @@ Visual Studio Code	Development environment
 
 
 
-## 4. Data Pipeline Architecture
+ 4. ## Data Pipeline Architecture
 
 The project follows an end-to-end data engineering and analytics workflow, from raw data preparation to business intelligence reporting.
 
@@ -62,7 +62,7 @@ View the complete visual architecture here:
 
 
 
-5. Data Preparation
+5. ## Data Preparation
 
 Python was used to prepare the hotel booking dataset before analytical modelling.
 
@@ -79,7 +79,7 @@ The original booking records were retained during duplicate investigation rather
 
 Data privacy: Raw and processed CSV files and local DuckDB databases are excluded from this public repository.
 
-6. dbt Data Modelling
+6. ## dbt Data Modelling
 
 The project uses dbt to organise SQL transformations into logical modelling layers.
 
@@ -109,7 +109,7 @@ dbt tests were executed to validate the analytical models.
 
 Latest recorded validation result: 20 tests passed.
 
-7. Power BI Dashboard
+7. ## Power BI Dashboard
 
 The Power BI reporting layer combines the cleaned booking data and dbt analytical models.
 
@@ -145,13 +145,13 @@ The estimated room revenue metric is calculated using ADR multiplied by the numb
 
 ## Dashboard Screenshots
 
-### 1. Booking Performance
+ 1. ## Booking Performance
 ![Booking Performance](./Screenshots/booking_perfomance.png)
 
-### 2. Cancellation Insights
+ 2. ## Cancellation Insights
 ![Cancellation Insights](https://raw.githubusercontent.com/bu-khosi/hotel-booking-analytics-dbt/master/Screenshots/cancellation_insights.png)
 
-### 3. Customer Behaviour
+ 3. ## Customer Behaviour
 ![Customer Behaviour](https://raw.githubusercontent.com/bu-khosi/hotel-booking-analytics-dbt/master/Screenshots/customer_behaviour.png)
 
 ---
@@ -162,7 +162,7 @@ The project follows an end-to-end analytics pipeline:
 
     
     
-8. Repository Structure
+8. ## Repository Structure
 
 hotel-booking-analytics-dbt/
 │
@@ -197,7 +197,7 @@ hotel-booking-analytics-dbt/
 ├── README.md
 └── .gitignore
 
-9. Getting Started
+9. ## Getting Started
 
 Prerequisites
 
@@ -244,7 +244,7 @@ dbt debug
 dbt run
 dbt test
 
-10. Key Analytical Considerations
+10. ## Key Analytical Considerations
 
 * Missing values are investigated rather than automatically treated as errors.
 * Repeated records are assessed in the context of the removal of personal identifiers.
@@ -252,7 +252,7 @@ dbt test
 * Sensitive personal information is excluded from the cleaned analytical dataset.
 * Database files and source datasets are kept outside the public repository.
 
-11. Future Improvements
+11. ## Future Improvements
 
 Potential extensions include:
 
@@ -263,7 +263,7 @@ Potential extensions include:
 * Automated data quality checks.
 * Scheduled pipeline execution and reporting.
 
-12. Author
+12. ## Author
 
 Golden Gabula
 
